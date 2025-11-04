@@ -1,4 +1,3 @@
-
 # module "br_inference_profile" {
 #     source = "./modules/bedrock"
 #     ai_inference_profile_name = "inf-prof-name"
@@ -29,12 +28,3 @@
 #   layers     = []
 #   created_by = "gaurav.hoskote@gmail.com"
 # }
-
-# resource "aws_lambda_permission" "call_context_kb_ingest_trigger" {
-#   statement_id  = "AllowExecutionFromS3Bucket"
-#   action        = "lambda:InvokeFunction"
-#   function_name = module.call_context_kb_ingest_lambda_function.function_name
-#   principal     = "s3.amazonaws.com"
-#   source_arn    = "arn:aws:s3:::uopx-dfs-prod-infra"
-# }
-
